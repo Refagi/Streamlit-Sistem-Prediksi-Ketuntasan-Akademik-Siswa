@@ -1,0 +1,4 @@
+Model,CV Mean ROC-AUC,Test Accuracy,Test Precision,Test Recall,Test F1-Score,Test ROC-AUC,Best Params
+Support Vector Machine (SVM),0.9928,0.9818,0.9722,0.9884,0.9802,0.9953,"{'classifier__C': 10, 'classifier__gamma': 'scale', 'classifier__kernel': 'linear'}"
+Random Forest,0.9716,0.91,0.894,0.9103,0.9021,0.9704,"{'classifier__max_depth': None, 'classifier__min_samples_split': 10, 'classifier__n_estimators': 200}"
+Decision Tree,0.9128,0.8275,0.8247,0.789,0.8065,0.9064,"{'classifier__ccp_alpha': 0.0, 'classifier__criterion': 'entropy', 'classifier__max_depth': 6, 'classifier__min_samples_split': 20}"
